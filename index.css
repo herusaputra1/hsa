@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: gray;
+}
+
+header {
+    background-color: #353434;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.materi {
+    width: 30%;
+    background: #353434;
+    padding: 15px;
+    border-radius: 8px;
+    color: white;
+}
+
+.materi ul {
+    list-style: none;
+}
+
+.materi li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #ecf0f1;
+    cursor: pointer;
+    border-radius: 5px;
+    color: black;
+}
+
+.materi li:hover {
+    background: #353434;
+    color: white;
+}
+
+.konten {
+    width: 70%;
+    background: #ecf0f1;
+    padding: 15px;
+    border-radius: 8px;
+    border: 5px solid #353434;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #2c3e50;
+    color: white;
+    margin-top: 20px;
+}
